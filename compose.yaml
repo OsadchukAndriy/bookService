@@ -19,7 +19,7 @@ services:
       retries: 10
 
   app:
-    build: .
+    image: ghcr.io/osadchukandriy/bookservice:latest
     restart: unless-stopped
 
     ports:
